@@ -105,9 +105,9 @@
   "url": "https://naxidigital-exyu128ssl.streaming.rs:8242/;stream.nsv"
  },
  {
-  "name": "Radio S 2000-te Folk",
-  "tag": "2000s folk, folk",
-  "url": "https://stream.radios.rs:9060/stream"
+  "name": "Radio S3 Južni",
+  "tag": "",
+  "url": "https://stream.radios.rs:9038/;*.mp3"
  },
  {
   "name": "Cool Radio Serbia",
@@ -115,64 +115,34 @@
   "url": "http://live.coolradio.rs/cool320"
  },
  {
-  "name": "Radio S3 Južni",
-  "tag": "",
-  "url": "https://stream.radios.rs:9038/;*.mp3"
- },
- {
-  "name": "Naxi Cafe Radio",
-  "tag": "",
-  "url": "https://naxidigital-cafe128ssl.streaming.rs:8022/;"
- },
- {
-  "name": "Naxi EXYU rock",
-  "tag": "exyu, rock",
-  "url": "http://naxidigital-exyurock48.streaming.rs:8405/"
- },
- {
-  "name": "Radio Morava",
-  "tag": "",
-  "url": "https://e3.radiomorava.rs/radio/8000/radiomorava128.mp3"
- },
- {
-  "name": "Radio S EX YU",
-  "tag": "bosnia, croatia",
-  "url": "https://stream.radios.rs:9042/stream"
- },
- {
   "name": "Radio S Narodni",
   "tag": "",
   "url": "https://stream.radios.rs:9016/;*.mp3"
  },
  {
-  "name": "Radio IN Beograd",
-  "tag": "Belgrade · folk, music",
-  "url": "https://radio3-64ssl.streaming.rs:9212/;*.mp3"
- },
- {
-  "name": "Naxi House Radio",
+  "name": "Naxi Ex-Yu Rock Radio",
   "tag": "",
-  "url": "https://naxidigital-house128ssl.streaming.rs:8002/;"
+  "url": "http://naxidigital-exyurock128.streaming.rs:8400/"
  },
  {
-  "name": "Radio S Folk Stars",
-  "tag": "folk, narodna",
-  "url": "https://stream.radios.rs:9024/stream"
+  "name": "TDI Radio",
+  "tag": "Belgrade · club, pop",
+  "url": "http://streaming.tdiradio.com:8000/tdiradio"
  },
  {
-  "name": "021 caffe",
+  "name": "Naxi Dance Radio",
   "tag": "",
-  "url": "https://centova.dukahosting.com/proxy/021kafe/stream"
+  "url": "https://naxidigital-dance128ssl.streaming.rs:8112/;"
+ },
+ {
+  "name": "Radio S 2000-te Folk",
+  "tag": "2000s folk, folk",
+  "url": "https://stream.radios.rs:9060/stream"
  },
  {
   "name": "Naxi 80e",
   "tag": "80s",
   "url": "https://naxidigital-80s128ssl.streaming.rs:8042/;"
- },
- {
-  "name": "Naxi Gold Radio",
-  "tag": "",
-  "url": "https://naxidigital-gold128ssl.streaming.rs:8062/;stream.nsv"
  },
  {
   "name": "Dasko i Mladja",
@@ -185,74 +155,14 @@
   "url": "https://naxidigital-90s128ssl.streaming.rs:8282/;stream.nsv"
  },
  {
-  "name": "Radio Balkan Trending",
+  "name": "JAT Radio",
+  "tag": "pop",
+  "url": "https://streaming.radiojat.rs/radiojat.mp3"
+ },
+ {
+  "name": "Naxi Cafe Radio",
   "tag": "",
-  "url": "https://radiobalkan.live/radio/live/trending.mp3"
- },
- {
-  "name": "Radio S3 Folk stars",
-  "tag": "narodna",
-  "url": "https://stream.radios.rs:9024/;"
- },
- {
-  "name": "Naxi Ex-Yu Rock Radio",
-  "tag": "",
-  "url": "http://naxidigital-exyurock128.streaming.rs:8400/"
- },
- {
-  "name": "Naxi Fitness",
-  "tag": "electronic",
-  "url": "https://naxidigital-fitness128ssl.streaming.rs:8292/;stream.nsv"
- },
- {
-  "name": "Radio 4P Narodna Muzika",
-  "tag": "",
-  "url": "http://server4p.com:8002/stream"
- },
- {
-  "name": "Radio S Gym",
-  "tag": "domaca, edm",
-  "url": "https://stream.radios.rs:9068/stream"
- },
- {
-  "name": "TDI Radio",
-  "tag": "Belgrade · club, pop",
-  "url": "http://streaming.tdiradio.com:8000/tdiradio"
- },
- {
-  "name": "Radio S3 Narodni",
-  "tag": "narodna",
-  "url": "https://stream.radios.rs:9016/;"
- },
- {
-  "name": "Radio 021 Rock",
-  "tag": "Vojvodina",
-  "url": "https://centova.dukahosting.com/proxy/rock/stream"
- },
- {
-  "name": "Antena Krusevac",
-  "tag": "",
-  "url": "http://antenaradio.org:4560/;stream.nsv"
- },
- {
-  "name": "Naxi Planeta Radio",
-  "tag": "zabavna - narodna",
-  "url": "http://planeta96-naxinacional.streaming.rs:8520/;"
- },
- {
-  "name": "Radio Srce Krajine",
-  "tag": "narodna - krajiška - uživo",
-  "url": "https://srv.mediastriming.com/8330/stream"
- },
- {
-  "name": "Naxi Love Radio",
-  "tag": "",
-  "url": "https://naxidigital-love128ssl.streaming.rs:8102/;"
- },
- {
-  "name": "Radio 021",
-  "tag": "",
-  "url": "https://radio.dukahosting.com/8006/stream"
+  "url": "https://naxidigital-cafe128ssl.streaming.rs:8022/;"
  },
  {
   "name": "Radio S Južni",
@@ -260,9 +170,9 @@
   "url": "https://stream.radios.rs:9038/stream"
  },
  {
-  "name": "Radio S Jazz",
-  "tag": "classic jazz, jazz",
-  "url": "https://stream.radios.rs:9076/stream"
+  "name": "Naxi EXYU rock",
+  "tag": "exyu, rock",
+  "url": "http://naxidigital-exyurock48.streaming.rs:8405/"
  },
  {
   "name": "Radio Balkan Narodna",
@@ -270,94 +180,19 @@
   "url": "https://radiobalkan.live/radio/live/narodna.mp3"
  },
  {
-  "name": "Radio Ritam Srca",
-  "tag": "narodna - folk",
-  "url": "https://s4.radio.co/s0f65dad2d/listen"
+  "name": "Radio IN Beograd",
+  "tag": "Belgrade · folk, music",
+  "url": "https://radio3-64ssl.streaming.rs:9212/;*.mp3"
  },
  {
-  "name": "Zrenjanin 103.6",
-  "tag": "exyu, folk",
-  "url": "https://radio.dukahosting.com:7031/stream"
+  "name": "Radio S Lounge",
+  "tag": "chillout, domaca",
+  "url": "https://stream.radios.rs:9062/stream"
  },
  {
-  "name": "Radio Šumadinac",
-  "tag": "zabavna - narodna",
-  "url": "https://media.srb-streaming.com/stream/radio-sumadinac-uzivo"
- },
- {
-  "name": "Naxi Radio Rock",
-  "tag": "zabavna - rock",
-  "url": "https://naxidigital-rock128ssl.streaming.rs:8182/;"
- },
- {
-  "name": "Nostalgie Radio Belgrade - 105,2 Mhz",
-  "tag": "",
-  "url": "https://nostalgie128ssl.streaming.rs:9252/;stream.mp3"
- },
- {
-  "name": "Radio Balkan Zabavna",
-  "tag": "",
-  "url": "https://radiobalkan.live/radio/live/zabavna.mp3"
- },
- {
-  "name": "Naxi Boem Radio",
-  "tag": "",
-  "url": "https://naxidigital-boem128ssl.streaming.rs:8162/;"
- },
- {
-  "name": "TDI Radio CRNA GORA",
-  "tag": "",
-  "url": "https://streaming.tdiradio.com/crnagora.mp3"
- },
- {
-  "name": "Hit Radio Istok",
-  "tag": "Zaječar · folk, izvorna",
-  "url": "https://radio.tvistok.com/radio/8000/live"
- },
- {
-  "name": "Domus Radio",
-  "tag": "alternative, local music",
-  "url": "https://libretime.domusradio.com/icecast/main"
- },
- {
-  "name": "naxi radio - cafe radio",
-  "tag": "cafe, chill",
-  "url": "http://naxidigital-cafe128.streaming.rs:8020/;stream.nsv"
- },
- {
-  "name": "Kolubara 96.9",
-  "tag": "pop",
-  "url": "https://kolubara.name.ba:8000/stream/1/"
- },
- {
-  "name": "Moj Radio",
-  "tag": "",
-  "url": "https://eu4.fastcast4u.com/proxy/svidakov?mp=/1"
- },
- {
-  "name": "Play",
-  "tag": "Serbia",
-  "url": "http://stream.playradio.rs:8001/play.aac"
- },
- {
-  "name": "Naxi Dance Radio",
-  "tag": "",
-  "url": "https://naxidigital-dance128ssl.streaming.rs:8112/;"
- },
- {
-  "name": "Dharmar Goa",
-  "tag": "",
-  "url": "https://radio.mugadavanje.rs/listen/dharmar_goa/dharmar"
- },
- {
-  "name": "Gudalo i Struna",
-  "tag": "gusle, izvorna",
-  "url": "https://stream.zeno.fm/kpcnnvbdfjtvv"
- },
- {
-  "name": "Naxi Blues",
-  "tag": "rock",
-  "url": "https://naxidigital-blues128ssl.streaming.rs:8312/;stream.nsv"
+  "name": "KISS FM EX YU",
+  "tag": "pop rock, rock",
+  "url": "https://stream.zeno.fm/abn3hm6w768uv"
  },
  {
   "name": "Bum Bum Radio",
@@ -365,39 +200,34 @@
   "url": "https://bumbum.nlnet.rs:8443/bumbum?download=false"
  },
  {
-  "name": "Radio Banja 2",
-  "tag": "pop - narodna - folk- uživo - starogradska",
-  "url": "https://stream.iradio.pro/proxy/radiobanja2?mp=/stream"
+  "name": "Cool Radio",
+  "tag": "Belgrade · folk",
+  "url": "http://176.9.30.66/cool64"
  },
  {
-  "name": "Naxi Clubbing Radio",
+  "name": "Naxi Planeta Radio",
+  "tag": "zabavna - narodna",
+  "url": "http://planeta96-naxinacional.streaming.rs:8520/;"
+ },
+ {
+  "name": "Naxi Boem Radio",
   "tag": "",
-  "url": "https://naxidigital-clubbing128ssl.streaming.rs:8092/;"
+  "url": "https://naxidigital-boem128ssl.streaming.rs:8162/;"
  },
  {
-  "name": "Naxi MAX",
-  "tag": "",
-  "url": "http://max96-naxinacional.streaming.rs:8530/;stream.nsv"
+  "name": "Radio Srce Krajine",
+  "tag": "narodna - krajiška - uživo",
+  "url": "https://srv.mediastriming.com/8330/stream"
  },
  {
-  "name": "Pumpaj Radio",
-  "tag": "Serbia · cultural values, dignity",
-  "url": "https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3"
- },
- {
-  "name": "Yu Eco Subotica 100.6",
-  "tag": "pop, rock",
-  "url": "https://s1.skeletor.rs/yueco"
- },
- {
-  "name": "Radio S4",
-  "tag": "dance, house",
-  "url": "https://stream.radios.rs:9006/;"
- },
- {
-  "name": "Radio Šumadinac Južni Vetar",
+  "name": "Radio Ritam Srca",
   "tag": "narodna - folk",
-  "url": "https://media.srb-streaming.com/stream/radio-sumadinac-juzni"
+  "url": "https://s4.radio.co/s0f65dad2d/listen"
+ },
+ {
+  "name": "Radio Beseda",
+  "tag": "orthodox christian, orthodox church",
+  "url": "http://radio.eparhijabacka.info:8000/RadioBeseda"
  },
  {
   "name": "TOP FM Belgrade - 106,8 MHz",
@@ -410,29 +240,204 @@
   "url": "http://185.119.88.88:8005/"
  },
  {
+  "name": "Balkan Radio 24/7",
+  "tag": "",
+  "url": "https://stream.laut.fm/balkan-radio-24-7"
+ },
+ {
+  "name": "Radio Delta 31",
+  "tag": "narodna - folk",
+  "url": "https://cast4.asurahosting.com/proxy/dejan/stream"
+ },
+ {
+  "name": "UnderGRAND radio",
+  "tag": "Vojvodina · metal, punk",
+  "url": "https://stream.zeno.fm/rp1swb5pgzzuv"
+ },
+ {
+  "name": "naxi radio - cafe radio",
+  "tag": "cafe, chill",
+  "url": "http://naxidigital-cafe128.streaming.rs:8020/;stream.nsv"
+ },
+ {
+  "name": "Radio S Folk Stars",
+  "tag": "folk, narodna",
+  "url": "https://stream.radios.rs:9024/stream"
+ },
+ {
+  "name": "Play Radio Rock",
+  "tag": "belgrade, internet radio",
+  "url": "https://stream.playradio.rs:8443/rock.mp3"
+ },
+ {
+  "name": "BANKER",
+  "tag": "",
+  "url": "http://banker96-naxinacional.streaming.rs:8540/"
+ },
+ {
+  "name": "Radio S EX YU",
+  "tag": "bosnia, croatia",
+  "url": "https://stream.radios.rs:9042/stream"
+ },
+ {
+  "name": "Radio S3 Trap And Rap",
+  "tag": "narodna - mix - rap - trap",
+  "url": "https://stream.radios.rs:9030/;"
+ },
+ {
+  "name": "021 caffe",
+  "tag": "",
+  "url": "https://centova.dukahosting.com/proxy/021kafe/stream"
+ },
+ {
+  "name": "Radio Fruska Gora",
+  "tag": "",
+  "url": "https://stream.iradio.pro/proxy/radiofruskagora?mp=/stream"
+ },
+ {
+  "name": "Antena Krusevac",
+  "tag": "",
+  "url": "http://antenaradio.org:4560/;stream.nsv"
+ },
+ {
+  "name": "Naxi MAX",
+  "tag": "",
+  "url": "http://max96-naxinacional.streaming.rs:8530/;stream.nsv"
+ },
+ {
+  "name": "Vladix 4 Rok",
+  "tag": "",
+  "url": "http://vladix.dukahosting.com:8010/;stream.nsv"
+ },
+ {
+  "name": "Naxi Gold Radio",
+  "tag": "",
+  "url": "https://naxidigital-gold128ssl.streaming.rs:8062/;stream.nsv"
+ },
+ {
+  "name": "Radio Sremac 102.7",
+  "tag": "folk music, pop music",
+  "url": "https://mpc2.mediacp.eu:8282/sremac"
+ },
+ {
   "name": "Radio Stara Čaršija",
   "tag": "narodna",
   "url": "http://radio.dukahosting.com:8026/;"
  },
  {
-  "name": "B92",
+  "name": "OK Radio Prelo",
   "tag": "",
-  "url": "http://stream.b92.net:7999/radio-b92.mp3"
+  "url": "http://live.okplus.rs:8050/;*.mp3"
  },
  {
-  "name": "Egeta Radio 2 (Narodna muzika)",
-  "tag": "Kladovo · folk, narodna muzika",
-  "url": "https://stream.zeno.fm/g7awzbwvzutvv"
- },
- {
-  "name": "JAT Radio",
-  "tag": "pop",
-  "url": "https://streaming.radiojat.rs/radiojat.mp3"
- },
- {
-  "name": "Radio Sloboda Kraljevo",
+  "name": "Naxi House Radio",
   "tag": "",
-  "url": "https://audio.slobodafm.com:8000/radio.mp3"
+  "url": "https://naxidigital-house128ssl.streaming.rs:8002/;"
+ },
+ {
+  "name": "Naxi Love Radio",
+  "tag": "",
+  "url": "https://naxidigital-love128ssl.streaming.rs:8102/;"
+ },
+ {
+  "name": "mr.chem fm",
+  "tag": "chillout, downtempo",
+  "url": "https://e20.yesstreaming.net:6217/stream"
+ },
+ {
+  "name": "Radio S Sport Urban",
+  "tag": "domaca, hip-hop",
+  "url": "https://stream.radios.rs:9080/stream"
+ },
+ {
+  "name": "Radio S Gym",
+  "tag": "domaca, edm",
+  "url": "https://stream.radios.rs:9068/stream"
+ },
+ {
+  "name": "Gudalo i Struna",
+  "tag": "gusle, izvorna",
+  "url": "https://stream.zeno.fm/kpcnnvbdfjtvv"
+ },
+ {
+  "name": "Naxi Latino",
+  "tag": "latino",
+  "url": "https://naxidigital-latino128ssl.streaming.rs:8232/;stream.nsv"
+ },
+ {
+  "name": "Naxi Blues",
+  "tag": "rock",
+  "url": "https://naxidigital-blues128ssl.streaming.rs:8312/;stream.nsv"
+ },
+ {
+  "name": "Naxi Kids",
+  "tag": "kids",
+  "url": "https://naxidigital-kids128ssl.streaming.rs:8052/;"
+ },
+ {
+  "name": "Nostalgija Radio",
+  "tag": "evergreen",
+  "url": "http://nostalgie128.streaming.rs:9250/;"
+ },
+ {
+  "name": "Radio Banja 2",
+  "tag": "pop - narodna - folk- uživo - starogradska",
+  "url": "https://stream.iradio.pro/proxy/radiobanja2?mp=/stream"
+ },
+ {
+  "name": "Nostalgie Radio Belgrade - 105,2 Mhz",
+  "tag": "",
+  "url": "https://nostalgie128ssl.streaming.rs:9252/;stream.mp3"
+ },
+ {
+  "name": "Naxi ExYu Radio HTTP",
+  "tag": "",
+  "url": "http://naxidigital-exyu48.streaming.rs:8245/"
+ },
+ {
+  "name": "Radio San Loznica",
+  "tag": "",
+  "url": "https://s1.skeletor.rs/san"
+ },
+ {
+  "name": "Play Radio Party",
+  "tag": "english, party",
+  "url": "https://stream.playradio.rs:8443/party.mp3"
+ },
+ {
+  "name": "OK Prelo Radio",
+  "tag": "narodna - krajiška",
+  "url": "https://stream.okplus.rs/listen/prelo/radio.mp3"
+ },
+ {
+  "name": "Naxi Kids SERBIA",
+  "tag": "misc",
+  "url": "http://naxidigital-kids128.streaming.rs:8050/"
+ },
+ {
+  "name": "Pink sr",
+  "tag": "",
+  "url": "https://edge9.pink.rs/pinkstream"
+ },
+ {
+  "name": "Radio Apatin",
+  "tag": "local programming, pop",
+  "url": "http://apatin96-naxinacional.streaming.rs:8500/"
+ },
+ {
+  "name": "Radio Slovo Ljubve",
+  "tag": "",
+  "url": "http://160.153.245.85:8000/stream/1/;*.mp3"
+ },
+ {
+  "name": "Radio S3 Folk stars",
+  "tag": "narodna",
+  "url": "https://stream.radios.rs:9024/;"
+ },
+ {
+  "name": "Yu Novi Pazar",
+  "tag": "zabavna - narodna",
+  "url": "https://yuradio.ipradio.rs:9036/;"
  },
  {
   "name": "Radio 021 100% domaće",
@@ -440,13 +445,8 @@
   "url": "https://centova.dukahosting.com/proxy/021domaca/stream"
  },
  {
-  "name": "Radio S Mix",
-  "tag": "folk, pop",
-  "url": "https://stream.radios.rs:9010/stream"
- },
- {
-  "name": "Radio S3 Trap And Rap",
-  "tag": "narodna - mix - rap - trap",
-  "url": "https://stream.radios.rs:9030/;"
+  "name": "Radio Stari Grad",
+  "tag": "",
+  "url": "https://stream.rsg.rs/live/"
  }
 ]
